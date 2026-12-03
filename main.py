@@ -23,16 +23,6 @@ def extract_data_from_html(target_item, target_mobile):
                 convert_web_page(mobile, str(path), target_item)
         
     # mobile_excel()
-    generated_files = [
-        Path("output.xlsx"),   # 若有產出 Excel 或報表，可一併收進同一個批次資料夾
-    ]
-    # 跑完後把時間戳資料夾、截圖資料夾與報表全部丟進 batch_runs/YYYYMMDD_HHMMSS/
-    move_all_to_batch_folder(
-        source_dir=".",
-        batch_root="batch_runs",
-        extra_paths=generated_files,
-        keep_names={"results"},  # 若有不想被搬走的資料夾可放這裡
-    )
 
 def convert_web_page(mobile, file_path, target_item):
     html_path = os.path.abspath(file_path)
