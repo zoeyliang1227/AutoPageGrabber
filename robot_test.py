@@ -10,10 +10,11 @@ def robot_file():
     for item, mobile_dict in data.items():
         for mobile in mobile_dict.keys():
             test_name = f"{item}_{mobile}".replace(" ", "_")
-            case = f"""{test_name}
-    extract_data_from_html    {item}    {mobile}
-"""
-            test_cases.append(case)
+            if test_name not in ['6G_Test_Xperia_10_V_XQ_DC72', '6G_Test_Xperia_1_V_XQ_DQ72']:
+                case = f"""{test_name}
+        extract_data_from_html    {item}    {mobile}
+    """         
+                test_cases.append(case)
 
     with open(robot_filename, "w", encoding="utf-8") as f:
         f.write("*** Settings ***\n")

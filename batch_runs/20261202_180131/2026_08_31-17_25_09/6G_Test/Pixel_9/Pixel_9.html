@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" /> 
+    <title>Airtest Report </title>
+    
+    <!--[if lt IE 9]>
+    <script src="https://css3-mediaqueries-js.googlecode.com/svn/trunk/css3-mediaqueries.js"></script>
+    <script src="http://html5shiv.googlecode.com/svn/trunk/html5.js"></script>
+    <![endif]-->
+
+    <link href="static//css/report.css" rel="stylesheet">
+
+    <script src="static//js/jquery-1.10.2.min.js"></script>
+    <script src="static//js/jquery-lang.js" charset="utf-8" type="text/javascript"></script>
+    <script src="static//js/langpack/zh_CN.js" charset="utf-8" type="text/javascript"></script>
+    <script src="static//js/lazyload.js" charset="utf-8" type="text/javascript"></script>
+    <script type="text/javascript">
+      data = {"steps": [{"title": "connect_mobile", "time": 1788173274.0540736, "code": {"name": "connect_mobile", "args": [{"key": "mobile_name", "value": "Pixel_9"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "clear_wifi_profile_google", "time": 1788173290.038186, "code": {"name": "clear_wifi_profile_google", "args": [{"key": "mobile_name", "value": "Pixel_9"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "TransportDisconnected", "time": 1788173300.9017148, "code": null, "screen": null, "desc": null, "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connectionpool.py\", line 787, in urlopen\n    response = self._make_request(\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connectionpool.py\", line 534, in _make_request\n    response = conn.getresponse()\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connection.py\", line 516, in getresponse\n    httplib_response = super().getresponse()\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\http\\client.py\", line 1377, in getresponse\n    response.begin()\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\http\\client.py\", line 320, in begin\n    version, status, reason = self._read_status()\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\http\\client.py\", line 289, in _read_status\n    raise RemoteDisconnected(\"Remote end closed connection without\"\nhttp.client.RemoteDisconnected: Remote end closed connection without response\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\requests\\adapters.py\", line 667, in send\n    resp = conn.urlopen(\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connectionpool.py\", line 841, in urlopen\n    retries = retries.increment(\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\util\\retry.py\", line 474, in increment\n    raise reraise(type(error), error, _stacktrace)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\util\\util.py\", line 38, in reraise\n    raise value.with_traceback(tb)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connectionpool.py\", line 787, in urlopen\n    response = self._make_request(\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connectionpool.py\", line 534, in _make_request\n    response = conn.getresponse()\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\urllib3\\connection.py\", line 516, in getresponse\n    httplib_response = super().getresponse()\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\http\\client.py\", line 1377, in getresponse\n    response.begin()\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\http\\client.py\", line 320, in begin\n    version, status, reason = self._read_status()\n  File \"C:\\Program Files\\WindowsApps\\PythonSoftwareFoundation.Python.3.9_3.9.3568.0_x64__qbz5n2kfra8p0\\lib\\http\\client.py\", line 289, in _read_status\n    raise RemoteDisconnected(\"Remote end closed connection without\"\nurllib3.exceptions.ProtocolError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\hrpc\\transport\\http.py\", line 23, in send\n    r = requests.post(self.endpoint, data=json.dumps(req), headers={'Content-Type': 'application/json'},\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\requests\\api.py\", line 115, in post\n    return request(\"post\", url, data=data, json=json, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\requests\\api.py\", line 59, in request\n    return session.request(method=method, url=url, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\requests\\sessions.py\", line 589, in request\n    resp = self.send(prep, **send_kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\requests\\sessions.py\", line 703, in send\n    r = adapter.send(request, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\requests\\adapters.py\", line 682, in send\n    raise ConnectionError(err, request=request)\nrequests.exceptions.ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\Code\\Airtest\\script\\android_function.py\", line 168, in wifi_connection\n    poco(\"com.android.settings:id/ssid\").click()\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\poco\\proxy.py\", line 23, in wrapped\n    return func(proxy, *args, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\poco\\proxy.py\", line 334, in click\n    ret = self.poco.click(pos_in_percentage)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\poco\\pocofw.py\", line 252, in click\n    ret = self.agent.input.click(pos[0], pos[1])\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\hrpc\\object_proxy.py\", line 92, in __call__\n    return self._client__.evaluate(self.__call_no_evaluate__(remote_obj_cache, *args))\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\hrpc\\client.py\", line 63, in evaluate\n    self.transport.send({'id': reqid, 'uri': obj_proxy._uri__, 'method': obj_proxy._invocation_path__},\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\hrpc\\transport\\http.py\", line 27, in send\n    raise TransportDisconnected(e)\nhrpc.exceptions.TransportDisconnected: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))\n", "log": "", "assert": null}, {"title": "wifi_connection", "time": 1788173300.9017148, "code": {"name": "wifi_connection", "args": [{"key": "mobile_name", "value": "Pixel_9"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "[log]Ip Address", "time": 1788173320.9650645, "code": null, "screen": null, "desc": null, "traceback": null, "log": "47: wlan0: {NO-CARRIER,BROADCAST,MULTICAST,UP,LOWER_UP} mtu 1500 qdisc pfifo_fast state DORMANT group default qlen 1000\r\n    link/ether 86:3e:ea:00:bf:74 brd ff:ff:ff:ff:ff:ff\r\n", "assert": null}, {"title": "[log]SSID", "time": 1788173323.4856498, "code": null, "screen": null, "desc": null, "traceback": null, "log": "Mobile FAIL to connect to SSID", "assert": null}, {"title": "check_wifi", "time": 1788173323.4856498, "code": {"name": "check_wifi", "args": [{"key": "mobile_name", "value": "Pixel_9"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "AdbShellError", "time": 1788173324.555066, "code": null, "screen": null, "desc": null, "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 414, in shell\n    out = self.raw_shell(cmd)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 372, in raw_shell\n    out = self.cmd(cmds, ensure_unicode=False)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 237, in cmd\n    raise AdbError(stdout, stderr)\nairtest.core.error.AdbError: stdout[b''] stderr[b'connect: Network is unreachable\\r\\n']\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\Code\\Airtest\\script\\android_function.py\", line 275, in ping_test\n    ping_log = shell(cmd)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\utils\\logwraper.py\", line 134, in wrapper\n    res = f(*args, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\api.py\", line 173, in shell\n    return G.DEVICE.shell(cmd)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\android.py\", line 505, in shell\n    return self.adb.shell(*args, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 416, in shell\n    raise AdbShellError(err.stdout, err.stderr)\nairtest.core.error.AdbShellError: stdout[b''] stderr[b'connect: Network is unreachable\\r\\n']\n", "log": "", "assert": null}, {"title": "ping_test", "time": 1788173324.555066, "code": {"name": "ping_test", "args": [{"key": "mobile_name", "value": "Pixel_9"}, {"key": "my_job", "value": "v4"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "AdbShellError", "time": 1788173325.6263099, "code": null, "screen": null, "desc": null, "traceback": "Traceback (most recent call last):\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 414, in shell\n    out = self.raw_shell(cmd)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 372, in raw_shell\n    out = self.cmd(cmds, ensure_unicode=False)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 237, in cmd\n    raise AdbError(stdout, stderr)\nairtest.core.error.AdbError: stdout[b''] stderr[b'ping: unknown host www.google.com\\r\\n']\n\nDuring handling of the above exception, another exception occurred:\n\nTraceback (most recent call last):\n  File \"D:\\Code\\Airtest\\script\\android_function.py\", line 275, in ping_test\n    ping_log = shell(cmd)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\utils\\logwraper.py\", line 134, in wrapper\n    res = f(*args, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\api.py\", line 173, in shell\n    return G.DEVICE.shell(cmd)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\android.py\", line 505, in shell\n    return self.adb.shell(*args, **kwargs)\n  File \"C:\\Users\\user\\AppData\\Local\\Packages\\PythonSoftwareFoundation.Python.3.9_qbz5n2kfra8p0\\LocalCache\\local-packages\\Python39\\site-packages\\airtest\\core\\android\\adb.py\", line 416, in shell\n    raise AdbShellError(err.stdout, err.stderr)\nairtest.core.error.AdbShellError: stdout[b''] stderr[b'ping: unknown host www.google.com\\r\\n']\n", "log": "", "assert": null}, {"title": "ping_test", "time": 1788173325.6263099, "code": {"name": "ping_test", "args": [{"key": "mobile_name", "value": "Pixel_9"}, {"key": "my_job", "value": "domain"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "[log]Open Browser", "time": 1788173334.6746542, "code": null, "screen": {"src": "log\\1788173334666.jpg", "rect": [], "pos": [], "vector": [], "confidence": null, "resolution": [1080, 2424], "_filepath": "log\\1788173334666.jpg", "thumbnail": "log\\1788173334666_small.jpg"}, "desc": null, "traceback": null, "log": "Open Browser", "assert": null}, {"title": "browse_web", "time": 1788173336.778587, "code": {"name": "browse_web", "args": [{"key": "mobile_name", "value": "Pixel_9"}]}, "screen": {"src": null, "rect": [], "pos": [], "vector": [], "confidence": null}, "desc": null, "traceback": "", "log": "", "assert": null}, {"title": "[log]Play Youtube-1", "time": 1788173345.7369142, "code": null, "screen": {"src": "log\\1788173345724.jpg", "rect": [], "pos": [], "vector": [], "confidence": null, "resolution": [1080, 2424], "_filepath": "log\\1788173345724.jpg", "thumbnail": "log\\1788173345724_small.jpg"}, "desc": null, "traceback": null, "log": "Play Youtube", "assert": null}, {"title": "[log]Play Youtube-2", "time": 1788173351.3029828, "code": null, "screen": {"src": "log\\1788173351281.jpg", "rect": [], "pos": [], "vector": [], "confidence": null, "resolution": [1080, 2424], "_filepath": "log\\1788173351281.jpg", "thumbnail": "log\\1788173351281_small.jpg"}, "desc": null, "traceback": null, "log": "Play Youtube", "assert": null}, {"title": "[log]Play Youtube-3", "time": 1788173356.8041313, "code": null, "screen": {"src": "log\\1788173356791.jpg", "rect": [], "pos": [], "vector": [], "confidence": null, "resolution": [1080, 2424], "_filepath": "log\\1788173356791.jpg", "thumbnail": "log\\1788173356791_small.jpg"}, "desc": null, "traceback": null, "log": "Play Youtube", "assert": null}, {"title": "[log]Play Youtube-4", "time": 1788173362.2682796, "code": null, "screen": {"src": "log\\1788173362255.jpg", "rect": [], "pos": [], "vector": [], "confidence": null, "resolution": [1080, 2424], "_filepath": "log\\1788173362255.jpg", "thumbnail": "log\\1788173362255_small.jpg"}, "desc": null, "traceback": null, "log": "Play Youtube", "assert": null}, {"title": "[log]Play Youtube-5", "time": 1788173367.8294075, "code": null, "screen": {"src": "log\\1788173367816.jpg", "rect": [], "pos": [], "vector": [], "confidence": null, "resolution": [1080, 2424], "_filepath": "log\\1788173367816.jpg", "thumbnail": "log\\1788173367816_small.jpg"}, "desc": null, "traceback": null, "log": "Play Youtube", "assert": null}, {"title": "watch_youtube", "time": 1788173372.839144, "code": {"name": "watch_youtube", "args": [{"key": "mobile_name", "value": "Pixel_9"}]}, "screen": null, "desc": null, "traceback": "", "log": "", "assert": null}], "name": "D:\\Code\\Airtest\\Result\\2026_08_31-17_25_09\\6G_Test\\android_function.log", "scale": 0.5, "test_result": true, "run_end": 1788173372.839144, "run_start": 1788173271.7732549, "static_root": "static//", "lang": "en", "records": [], "info": {"name": "android_function.py", "path": "D:\\Code\\Airtest\\Result\\2026_08_31-17_25_09\\6G_Test\\android_function.log\\android_function.py", "author": "", "title": "", "desc": "", "devices": {}}, "log": "log\\log.txt", "console": ""};
+      lang = new Lang();
+      lang.init({
+        defaultLang: 'en',
+        currentLang: 'en'
+      });
+    </script>
+  </head>
+
+  <body>
+
+    <div class="container-fluid">
+      <div class="row">
+        
+        <div id="main" class="main col-md-12">
+          <div id="back_multi"></div>
+          <h1 class="title">Airtest Report </h1>
+          
+          <div class="summary" >
+
+            <div class="show-horizontal">
+              <div class="info info1">
+                <div class="info-left">
+                  <img id='result-img' />
+                </div>
+                <div class="info-right">
+                  <div class="info-title"><span lang='en'>Airtest Report</span>
+                    <label id='result-desc' lang="en"></label>
+                  </div>
+                  <div class="info-content">
+                    <div class='info-sub start'></div>
+                    <div class='info-sub time'></div>
+                  </div>
+                  <div class="info-toal">
+                    <div class="info-step">
+                      <span class="info-name" lang="en">Steps: </span>
+                      <span class="info-value">19</span>
+                    </div>
+                    <div class="info-time">
+                      <span class="info-name" lang="en">Time: </span>
+                      <span class="info-value duration">xxx</span>
+                    </div>
+                    
+                    
+                    <div class="info-log">
+                      <span class="info-name" lang="en">Log: </span>
+                      <span class="info-value log">
+                        <a href="log\log.txt" target="_blank" download="log.txt">log.txt <img src="static//image/download_log.svg" /></a>
+                      </span>
+                    </div>
+                    
+                  </div>
+                </div>
+              </div>
+
+              <div class="info info2">
+                <div class="info-left"></div>
+                <div class="info-right">
+                  <div class="info-title"><span lang='en'>Executors</span></div>
+                  <div class="info-content">
+                    <div class="info-execute">
+                      <div class="circle-img"></div>
+                      
+                        <div class="info-name" lang="en">Author: Anonymous</div>
+                      
+                    </div>
+                    <div class="info-execute">
+                      <div class="circle-img"></div>
+                      <div class="info-file" title="D:\Code\Airtest\Result\2026_08_31-17_25_09\6G_Test\android_function.log\android_function.py">android_function.py
+                        <img id="copy_path" class="copy-img" data-value="D:\Code\Airtest\Result\2026_08_31-17_25_09\6G_Test\android_function.log\android_function.py" title="copy file path to clipboard" src="static//image/copy.svg" />
+                      </div>
+                    </div>
+
+                    
+
+                  </div>
+                </div>
+              </div>
+            </div>
+            
+            
+          </div>
+          <div class="device" id='device'>
+          </div>
+          <!-- 可以额外显示自定义模块，支持插入Html内容 -->
+          
+          <div class="gallery">
+            <div class="info-title"><span lang="en">Quick view</span></div>
+            <div class ='placeholder'>
+              <div class="content">
+              </div>
+            </div>
+          </div>
+
+          <!--单步-->
+          
+          
+          <div class="steps">
+            <div class="content">
+              <div class="steps-head">
+                <div class="head-left">
+                  <div class="order" id='order'><span lang="en">order</span></div>
+                  <div class="order" id='duration'><span lang="en">duration</span></div>
+                  <div class="order" id='status'><span lang="en">status</span></div>
+                </div>
+                <div class="head-right">
+                  <span lang="en" class="jump-wrong" id='jump-wrong'>Jump to wrong step</span>
+                  <span lang="en">Filter by:</span>
+                  <span class="filters">
+                    <span lang="en" class="filter" id="all" alt="show all steps">All</span>
+                    <span lang="en" class="filter" id='success' alt="show success steps only">Success</span>
+                    <span lang="en" class="filter" id='fail' alt="show failed steps only">Failed</span>
+                    <span lang="en" class="filter" id="assert" alt="show steps with assertion only">Assert</span>
+                  </span>
+                </div>
+              </div>
+              <div class="steps-content">
+                <div class="step-left" id='step-left'>
+                  <div class="step-list"></div>
+                  <div id="pageTool"></div>
+                </div>
+                <div class="step-right" id='step-right'></div>
+              </div>
+            </div>
+            
+            </div>
+        </div>
+        
+      
+      <div class="footer">
+        <div class="footer-content">
+          <div class="foo">
+            <div class="interfaces">
+              <a class="icon" href="https://github.com/AirtestProject/Airtest"  target="_blank">
+                <img src="static//image/Airtest.png" alt="airtest">
+              </a>
+              <a class="icon" href="https://github.com/AirtestProject/poco"  target="_blank">
+                <img src="static//image/poco.png" alt="Poco">
+              </a>
+            </div>
+          </div>
+          <div class="foo">
+            <div class="apps">
+              <a class="icon ide" href="http://airtest.netease.com/"  target="_blank">
+                <img src="static//image/AirtestIDE.png" alt="AirtestIDE">
+              </a>
+              <a class="icon" href="https://airlab.163.com/"  target="_blank">
+                <img src="static//image/AirLab.png" alt="AirLab">
+              </a>
+            </div>
+          </div>
+          <div class="foo">
+            <div class="corp">
+                <img src="static//image/netease.png" alt="NetEase">
+                <span lang="en">© 1997 - 2020 NetEase, Inc. All Rights Reserved.</span>
+            </div>
+          </div>
+        </div>
+      </div> 
+      
+      </div>
+      <!-- 录屏 -->
+      <div class="row gif-wrap show">
+          <div class="menu">
+            <div class="pattern pattern1">
+              <div class="minimize">
+                <img title="minimize" src="static//image/minimize.svg" />
+              </div>
+              <div class="close">
+                <img title="close" src="static//image/close.svg" />
+              </div>
+            </div>
+            <div class="pattern pattern2">
+              <div class="maximize">
+                <img title="maximize" src="static//image/maximize.svg" />
+              </div>
+            </div>
+          </div>
+          <div class="col-md-6">
+            
+          </div>
+        </div>
+        <!-- max pic -->
+      <div id='magnify' class="mask hide">
+        <div class="content">
+        </div>
+      </div>
+    </div>
+
+  <link href="static//css/monokai_sublime.min.css" rel="stylesheet">
+  <script src="static//js/highlight.min.js"></script>
+  <script type="text/javascript" src="static//js/paging.js"></script>
+  <script src="static//js/report.js"></script>
+</body>
+</html>

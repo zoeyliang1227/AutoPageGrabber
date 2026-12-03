@@ -14,7 +14,7 @@
 
 ## Run
 - main.py > Main program
-- robot_file.py > Create .robot
+- robot_test.py > Create .robot
 - test.robot > Run the robot
 - ./run.sh > Run the robot and data_processing.py
 
